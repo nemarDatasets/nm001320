@@ -1,0 +1,82 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Burroughs, Amelia": {},
+    "Kazanina, Nina": {},
+    "Houghton, Conor": {
+      "orcid": "0000-0001-5017-9473"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.4385970",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41598-021-81901-5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2020.12.22.423994",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001320",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001320",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Grammatical category and the neural processing of phrases - EEG data",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "3.70 GB (42 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG recordings from 20 participants who listened to isochronous streams of monosyllabic words, used to test whether cortical entrainment at the two-word phrase rate depends on grammatical structure or only on repetition of grammatical category. Sequences either alternated grammatical categories so that two-word phrases could be formed (e.g. 'cold food loud room') or lacked grammatical structure (e.g. 'rough give ill tell'). Entrainment at the phrase rate appeared only in the grammatical condition. This is a BIDS conversion of the original Zenodo release.",
+  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz while participants listened to isochronous streams of monosyllabic words in grammatical and non-grammatical conditions (task: phrasetracking). Ethical approval was obtained from the University of Bristol Faculty of Science ethics board.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "frequency tagging"
+    },
+    {
+      "term": "neural entrainment"
+    },
+    {
+      "term": "syntax"
+    },
+    {
+      "term": "language comprehension"
+    },
+    {
+      "term": "speech perception"
+    }
+  ],
+  "source_hash": "ea347781cfa37d789ac038ed590458676e9c37f78e48f66d3d9b226c83f97f9e"
+}
