@@ -1,0 +1,27 @@
+{
+  "Name": "Grammatical category and the neural processing of phrases - EEG data",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Burroughs, Amelia",
+    "Kazanina, Nina",
+    "Houghton, Conor"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.4385970",
+      "URL": "https://zenodo.org/records/4385970"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41598-021-81901-5",
+    "https://zenodo.org/records/4385970",
+    "https://doi.org/10.1101/2020.12.22.423994"
+  ],
+  "EthicsApprovals": [
+    "Ethical approval for our experimental procedures were obtained from the University of Bristol Faculty of Science ethics board."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

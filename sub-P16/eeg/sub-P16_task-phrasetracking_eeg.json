@@ -1,0 +1,19 @@
+{
+  "TaskName": "Frequency-tagged two-word phrase listening",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 1000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 3053.419,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Participants listened to isochronous streams of two-word sequences (one syllable per word, 320 ms words) from four conditions (adjective-noun AN, adjective-verb AV, matched pairs MP, random RR) while EEG was recorded; inter-trial phase coherence at the syllable (3.125 Hz) and phrase (1.5625 Hz) rates was analysed (Burroughs et al., Sci Rep 2021)."
+}

@@ -1,0 +1,42 @@
+# Grammatical category and the neural processing of phrases - EEG data
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: Grammatical category and the neural processing of phrases - EEG data. This deposit contains 20 participant(s); 20 EEG recording(s); task(s): phrasetracking. Source record: https://zenodo.org/records/4385970.
+EEG data presented in the paper Grammar, lexical category and the neural processing of phrases Amelia Burroughs, Nina Kazanina, Conor Houghton abstract: The interlocking roles of lexical, syntactic and semantic processing in language comprehension has been the subject of longstanding debate. Recently, the cortical response to a frequency-tagged linguistic stimulus has been shown to track the rate of phrase and sentence, as well as syllable, presentation. This could be interpreted as evidence for the hierarchical processing of speech, or as a response to the repetition of grammatical category. To examine the extent to which hierarchical structure plays a role in language processing we record EEG from human participants as they listen to isochronous streams of monosyllabic words. Comparing responses to sequences in which grammatical category is strictly alternating and chosen such that two-word phrases can be grammatically constructed - cold food loud room - or is absent - rough give ill tell - showed cortical entrainment at the two-word phrase rate was only present in the grammatical condition. Thus, grammatical category repetition alone does not yield entertainment at higher level 
+
+This BIDS dataset contains 20 recordings (20 BrainVision) from 20 subject labels, 17.2 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Burroughs, Amelia, Kazanina, Nina, Houghton, Conor. "Grammatical category and the neural processing of phrases - EEG data". https://zenodo.org/records/4385970. This deposit is a signal-identical BIDS conversion of that release.
+
+## Source
+Upstream record: Grammatical category and the neural processing of phrases - EEG data, https://doi.org/10.5281/zenodo.4385970 (CC-BY-4.0), retrieved 2026-12-06.
+Associated publication: https://doi.org/10.1038/s41598-021-81901-5
+
+## What was converted
+- Every EEG/physiological recording in BrainVision format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
+- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
+- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 20 subject labels result.
+
+- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 20 of the 20 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 3 .txt file(s); 2 .readme file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+In 4 BrainVision header/marker file(s) the upstream record names a data or marker file that is not in the deposit (the files carry a different name); the text reference was pointed at the file of the same name stem. No signal byte was changed.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
+
+## Licence and ethics status (2026-12-06)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: Ethical approval for our experimental procedures were obtained from the University of Bristol Faculty of Science ethics board.
+
+## At a glance
+
+- 20 participant(s); 20 EEG recording(s); task(s): phrasetracking; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
