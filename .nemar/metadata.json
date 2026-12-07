@@ -1,13 +1,40 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Grammatical category and the neural processing of phrases: raw 32-channel EEG during frequency-tagged two-word phrase listening (20 participants)",
+  "description": "Raw 32-channel scalp EEG recorded from 20 right-handed native English speakers while they listened to isochronous, frequency-tagged streams of monosyllabic words. The streams were built from two-word sequences in four conditions (adjective-noun, adjective-verb, mixed phrase, random) plus two filler conditions. The dataset supports study of how grammatical category shapes the neural tracking of phrases. Recordings are unprocessed BrainVision files, one continuous recording per participant.",
+  "methods_description": "EEG was recorded with a BrainAmp DC amplifier (32 Ag/AgCl electrodes, FCz reference, 1000 Hz). Words were presented at 3.125 Hz (320 ms per word), giving a two-word phrase rate of 1.5625 Hz. An attention question followed each stream. Recordings are raw, with no filtering, re-referencing, resampling or epoching.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Burroughs, Amelia": {},
-    "Kazanina, Nina": {},
+    "Kazanina, Nina": {
+      "orcid": "0000-0001-7737-4279"
+    },
     "Houghton, Conor": {
       "orcid": "0000-0001-5017-9473"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "frequency tagging"
+    },
+    {
+      "term": "phrase processing"
+    },
+    {
+      "term": "grammatical category"
+    },
+    {
+      "term": "speech perception"
+    },
+    {
+      "term": "syntax"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.4385970",
@@ -33,16 +60,18 @@
       "identifier": "https://nemar.org/dataset/nm001320",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.4019709",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "Grammatical category and the neural processing of phrases - EEG data",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "3.70 GB (42 files)"
   ],
@@ -56,27 +85,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG recordings from 20 participants who listened to isochronous streams of monosyllabic words, used to test whether cortical entrainment at the two-word phrase rate depends on grammatical structure or only on repetition of grammatical category. Sequences either alternated grammatical categories so that two-word phrases could be formed (e.g. 'cold food loud room') or lacked grammatical structure (e.g. 'rough give ill tell'). Entrainment at the phrase rate appeared only in the grammatical condition. This is a BIDS conversion of the original Zenodo release.",
-  "methods_description": "EEG was recorded with a Brain Products system at 1000 Hz while participants listened to isochronous streams of monosyllabic words in grammatical and non-grammatical conditions (task: phrasetracking). Ethical approval was obtained from the University of Bristol Faculty of Science ethics board.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "frequency tagging"
-    },
-    {
-      "term": "neural entrainment"
-    },
-    {
-      "term": "syntax"
-    },
-    {
-      "term": "language comprehension"
-    },
-    {
-      "term": "speech perception"
-    }
-  ],
-  "source_hash": "ea347781cfa37d789ac038ed590458676e9c37f78e48f66d3d9b226c83f97f9e"
+  "source_hash": "781574768da70848bfe99adbd7342a8d28438650d73ae19fc938b4edbfee8d4f"
 }
