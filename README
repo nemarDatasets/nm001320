@@ -1,42 +1,41 @@
-# Grammatical category and the neural processing of phrases - EEG data
+# Grammatical category and the neural processing of phrases: raw 32-channel EEG during frequency-tagged two-word phrase listening (20 participants)
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Grammatical category and the neural processing of phrases - EEG data. This deposit contains 20 participant(s); 20 EEG recording(s); task(s): phrasetracking. Source record: https://zenodo.org/records/4385970.
-EEG data presented in the paper Grammar, lexical category and the neural processing of phrases Amelia Burroughs, Nina Kazanina, Conor Houghton abstract: The interlocking roles of lexical, syntactic and semantic processing in language comprehension has been the subject of longstanding debate. Recently, the cortical response to a frequency-tagged linguistic stimulus has been shown to track the rate of phrase and sentence, as well as syllable, presentation. This could be interpreted as evidence for the hierarchical processing of speech, or as a response to the repetition of grammatical category. To examine the extent to which hierarchical structure plays a role in language processing we record EEG from human participants as they listen to isochronous streams of monosyllabic words. Comparing responses to sequences in which grammatical category is strictly alternating and chosen such that two-word phrases can be grammatically constructed - cold food loud room - or is absent - rough give ill tell - showed cortical entrainment at the two-word phrase rate was only present in the grammatical condition. Thus, grammatical category repetition alone does not yield entertainment at higher level 
-
-This BIDS dataset contains 20 recordings (20 BrainVision) from 20 subject labels, 17.2 h of data in total (measured from the file headers).
-
-
-## Citation and contact
-
-Burroughs, Amelia, Kazanina, Nina, Houghton, Conor. "Grammatical category and the neural processing of phrases - EEG data". https://zenodo.org/records/4385970. This deposit is a signal-identical BIDS conversion of that release.
+Raw scalp EEG (BrainAmp DC, 32 channels, 1000 Hz, BrainVision) from 20 right-handed native English speakers who listened to isochronous streams of monosyllabic words (320 ms per word) built from two-word sequences of four conditions (adjective-noun, adjective-verb, mixed phrase, random) plus two filler conditions, with an attention question after each stream. One continuous recording per participant (`task-phrasetracking`). EEG only: the record's text files are not included. The recordings are raw: no filtering, re-referencing, resampling or epoching was applied.
 
 ## Source
-Upstream record: Grammatical category and the neural processing of phrases - EEG data, https://doi.org/10.5281/zenodo.4385970 (CC-BY-4.0), retrieved 2026-12-06.
-Associated publication: https://doi.org/10.1038/s41598-021-81901-5
 
-## What was converted
-- Every EEG/physiological recording in BrainVision format found in the upstream record, one BIDS recording per upstream file. Subject, session, task, run and acquisition labels come from a mapping of the upstream recording files written by reading the upstream record, its documentation files and its publication (the basis of each file's labels is quoted in the mapping, which is not part of this deposit).
-- BrainVision files (header, marker and data file) are copied apart from file renaming and the references between the three files (anonymisation edits, if any were made, are listed below); the markers are also listed in `events.tsv`.
-- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 20 subject labels result.
+- Source title: Grammatical category and the neural processing of phrases - EEG data
+- Source record: Burroughs, Amelia; Kazanina, Nina; Houghton, Conor (2020). Zenodo, version 3, https://doi.org/10.5281/zenodo.4385970 (published 2020-09-30; the newest of the record's three versions, concept DOI 10.5281/zenodo.4019709).
+- Licence of the source record: Creative Commons Attribution 4.0 International. This dataset is distributed under the same licence (`CC-BY-4.0`).
+- Publication: Burroughs, A., Kazanina, N., & Houghton, C. (2021). Grammatical category and the neural processing of phrases. Scientific Reports, 11, 2446. https://doi.org/10.1038/s41598-021-81901-5 . Its data availability statement cites the record's concept DOI 10.5281/zenodo.4019709, and the record's description names the article. Preprint: https://doi.org/10.1101/2020.12.22.423994 .
 
-- Anonymisation edit in BrainVision marker files: the acquisition date/time field of the `New Segment` marker is set to `19000101000000000000` in 20 of the 20 .vmrk files (the NEMAR identifier sanitiser replaces the recording date); marker positions, types and descriptions are unchanged.
+## What was converted and what was left out
 
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 3 .txt file(s); 2 .readme file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+- Converted: the 20 BrainVision recordings of the record (participants P1 to P20; header, marker and data file each), one BIDS recording per participant. The source file names also carry the recording date; the dates are not used. In 4 headers or marker files the source refers to a data or marker file under a different name; that reference was pointed at the file of the same name stem.
+- Left out: the record's 5 text files (`markers.README`, `file_list.README`, `file_list.txt`, `file_list_full.txt`, `file_list_P1-4.txt`). They remain available in the source record.
+- The BrainVision signal data were not modified. In the 20 marker files the date and time of the `New Segment` marker was replaced by `19000101000000000000`; all other marker positions, types and descriptions are unchanged.
 
-In 4 BrainVision header/marker file(s) the upstream record names a data or marker file that is not in the deposit (the files carry a different name); the text reference was pointed at the file of the same name stem. No signal byte was changed.
+## Participants and recordings
 
-## Conversion
+- Participants: 20. The publication states that twenty right-handed native English speakers took part; the record holds one recording for each of P1 to P20, labelled `sub-P01` to `sub-P20`. `participants.tsv` lists the labels only.
+- Recordings: 20 continuous recordings, one per participant, 17.25 h in total, measured from the file headers (48 to 59 minutes each).
+- Task label `phrasetracking`: listening to the frequency-tagged word streams described in the publication (words at 3.125 Hz, two-word phrases at 1.5625 Hz).
+- Events: `events.tsv` lists the BrainVision markers as recorded (`Stimulus/S<code>`, plus `DC Correction` markers). The record's `markers.README` gives the code ranges of six stream types (advp 0-24, rrrv 30-54, rrrr 60-84, avav 90-114, anan 120-144, phmi 150-174) and the response buttons (201 enter, 202 y, 203 n). It also states that the marker files of P5 to P20 are fully corrected, while those of P1 to P4 are corrected only for the avav, anan and phmi streams. The publication names four conditions (AN, AV, MP, RR) and two filler conditions but does not give the mapping to these codes, so no mapping is added here.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
+## Channels
 
-## Licence and ethics status (2026-12-06)
+Each recording has 32 EEG channels (10-20 layout including TP9, TP10, PO9 and PO10) at 1000 Hz, as described in the publication (32 Ag/AgCl electrodes, FCz reference; the reference is not stored as a channel).
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Ethical approval for our experimental procedures were obtained from the University of Bristol Faculty of Science ethics board.
+## Other content
 
-## At a glance
+- `derivatives/neuralreport/`: an automated signal-quality summary (HTML report and JSON summary) computed by NEMAR from the converted recordings. It is not part of the source record.
 
-- 20 participant(s); 20 EEG recording(s); task(s): phrasetracking; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
+## Ethics
+
+`EthicsApprovals` quotes the publication (Methods, Participants): "Ethical approval for our experimental procedures were obtained from the University of Bristol Faculty of Science ethics board."
+
+## Citation
+
+Please cite the source record (Burroughs, Kazanina & Houghton, 2020, "Grammatical category and the neural processing of phrases - EEG data", https://doi.org/10.5281/zenodo.4385970) and the publication (https://doi.org/10.1038/s41598-021-81901-5).
