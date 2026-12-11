@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Grammatical category and the neural processing of phrases: raw 32-channel EEG during frequency-tagged two-word phrase listening (20 participants)",
+  "title": "Grammatical category and the neural processing of phrases - EEG data",
   "description": "Raw 32-channel scalp EEG recorded from 20 right-handed native English speakers while they listened to isochronous, frequency-tagged streams of monosyllabic words. The streams were built from two-word sequences in four conditions (adjective-noun, adjective-verb, mixed phrase, random) plus two filler conditions. The dataset supports study of how grammatical category shapes the neural tracking of phrases. Recordings are unprocessed BrainVision files, one continuous recording per participant.",
   "methods_description": "EEG was recorded with a BrainAmp DC amplifier (32 Ag/AgCl electrodes, FCz reference, 1000 Hz). Words were presented at 3.125 Hz (320 ms per word), giving a two-word phrase rate of 1.5625 Hz. An attention question followed each stream. Recordings are raw, with no filtering, re-referencing, resampling or epoching.",
   "license": "CC-BY-4.0",
