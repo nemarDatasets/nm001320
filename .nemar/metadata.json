@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Grammatical category and the neural processing of phrases - EEG data",
-  "description": "Raw 32-channel scalp EEG recorded from 20 right-handed native English speakers while they listened to isochronous, frequency-tagged streams of monosyllabic words. The streams were built from two-word sequences in four conditions (adjective-noun, adjective-verb, mixed phrase, random) plus two filler conditions. The dataset supports study of how grammatical category shapes the neural tracking of phrases. Recordings are unprocessed BrainVision files, one continuous recording per participant.",
-  "methods_description": "EEG was recorded with a BrainAmp DC amplifier (32 Ag/AgCl electrodes, FCz reference, 1000 Hz). Words were presented at 3.125 Hz (320 ms per word), giving a two-word phrase rate of 1.5625 Hz. An attention question followed each stream. Recordings are raw, with no filtering, re-referencing, resampling or epoching.",
+  "description": "Raw 32-channel scalp EEG recorded from 20 right-handed native English speakers who listened to isochronous streams of monosyllabic words (320 ms per word). The streams were built from two-word sequences in four conditions (adjective-noun, adjective-verb, mixed phrase, random) plus two filler conditions, with an attention question after each stream. The dataset supports study of frequency-tagged neural tracking of words and phrases and the role of grammatical category in phrase processing.",
+  "methods_description": "EEG was recorded with a BrainAmp DC amplifier using 32 Ag/AgCl electrodes (10-20 layout, FCz reference) at 1000 Hz, one continuous recording of 48 to 59 minutes per participant. Words were presented at 3.125 Hz, so two-word phrases occurred at 1.5625 Hz. Recordings are raw, with no filtering, re-referencing, resampling or epoching.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,13 +20,13 @@
       "term": "EEG"
     },
     {
-      "term": "frequency tagging"
-    },
-    {
       "term": "phrase processing"
     },
     {
       "term": "grammatical category"
+    },
+    {
+      "term": "frequency tagging"
     },
     {
       "term": "speech perception"
@@ -85,5 +85,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "781574768da70848bfe99adbd7342a8d28438650d73ae19fc938b4edbfee8d4f"
+  "source_hash": "c115fcce943e46cf3b6ef7058b84aee39d98eec34c9537e11cdc1b7e182a48a9"
 }
