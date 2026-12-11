@@ -24,5 +24,6 @@
     "Ethical approval for our experimental procedures were obtained from the University of Bristol Faculty of Science ethics board."
   ],
   "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the source record (Burroughs, Kazanina & Houghton, 2020, 'Grammatical category and the neural processing of phrases - EEG data', Zenodo, doi:10.5281/zenodo.4385970) and the publication Burroughs, Kazanina & Houghton (2021), Scientific Reports 11:2446, doi:10.1038/s41598-021-81901-5."
+  "HowToAcknowledge": "Please cite the source record (Burroughs, Kazanina & Houghton, 2020, 'Grammatical category and the neural processing of phrases - EEG data', Zenodo, doi:10.5281/zenodo.4385970) and the publication Burroughs, Kazanina & Houghton (2021), Scientific Reports 11:2446, doi:10.1038/s41598-021-81901-5.",
+  "DatasetDOI": "10.82901/nemar.nm001320"
 }
